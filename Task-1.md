@@ -44,4 +44,4 @@ Some resources for the part:
 * [https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text)
 * [https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text)
 
-If you have **any sort of doubt**, feel **absolutely **free to post it on the group or PM your mentors.
+If you have **any sort of doubt**, feel **absolutely** free to post it on the group or PM your mentors.
