@@ -20,7 +20,7 @@ Repository for IECSE Web Winter Project 2019, contains the resources as well as 
   
 
  	```
-        git checkout -b <your-name-here>
+    git checkout -b <your-name-here>
  	git checkout <your-name-here>	// to make sure you are in your own branch
  	git add .	// adds all files and subfolders to be committed in the current directory
  	git commit -m "Task #0: description"
