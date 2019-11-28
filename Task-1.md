@@ -42,6 +42,6 @@ Some resources for the part:
 * [https://www.w3schools.com/css/css_selectors.asp](https://www.w3schools.com/css/css_selectors.asp)
 * [https://www.w3schools.com/css/css_boxmodel.asp](https://www.w3schools.com/css/css_boxmodel.asp)
 * [https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text)
-* [https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text)
+* [https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout)
 
 If you have **any sort of doubt**, feel **absolutely** free to post it on the group or PM your mentors.
