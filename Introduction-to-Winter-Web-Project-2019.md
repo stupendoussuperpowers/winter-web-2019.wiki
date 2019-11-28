@@ -1,4 +1,4 @@
-# Welcome to the Web Winter Project 2019!
+
 Repository for IECSE Web Winter Project 2019, contains the resources as well as links to help you with the tasks.
 
 # Instructions
