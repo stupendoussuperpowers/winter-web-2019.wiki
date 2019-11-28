@@ -28,5 +28,5 @@ Repository for IECSE Web Winter Project 2019, contains the resources as well as 
     ```
 
  - All solutions will be uploaded to master.
- - Link to the Git Cheat Sheet [GitCheatSheet](https://github.com/stupendoussuperpowers/winter-web-2019/IntrotoGithub.md)
+ - Link to the Git Cheat Sheet [GitCheatSheet](https://github.com/stupendoussuperpowers/winter-web-2019/wiki/Git-Cheat-Sheet)
  - All tasks will be posted on the [wiki](https://github.com/stupendoussuperpowers/winter-web-2019/wiki).
