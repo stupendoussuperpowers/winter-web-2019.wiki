@@ -1,6 +1,17 @@
 
 Repository for IECSE Web Winter Project 2019, contains the resources as well as links to help you with the tasks.
 
+# Introduction to Git and Github
+- Git is an open-source system, that is used for version control while developing software. It is used for tracking changes, and is meant for easy collaborations.
+- Github is where you can host your git repositories, and collaborate using git on the internet. Github can be used from the browser or from the git command line.
+
+# Installation
+ - Instructions to install git on Linux, MacOS and Windows can be found here: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+
+# Setting up this repository on your computer
+ - Open Git Bash and create a new Folder on your computer, using `mkdir winter-web-2019`
+ - Clone the repository using `git clone https://github.com/stupendoussuperpowers/winter-web-2019.git`
+ - Move to this directory using `cd winter-web-2019`
 # Instructions
  - Create a new branch with your name using the command `git checkout -b <branch-name>`, with branch name in format
  	`<first-name>"-"<last-name>`. eg.- `git checkout -b <your-name-here>`.
