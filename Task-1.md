@@ -34,7 +34,7 @@ Finish up with this part, **only then proceed** to the next part.
 
 For this part, we'll be looking into **CSS**. Cascading Style Sheet is used to make web pages _attractive_. **Make a copy of your previous HTML file and create a CSS file to attach to it.** Style the easier components first then move onto the harder ones. 
 
-Get familiar with [Google Fonts](https://fonts.google.com/), look into **image stylin**g and _beware _of **line styling** and why look up why you shouldn't use it. Include social icons on the page which redirect you to respective social websites. Try looking into various backgrounds for the web page.
+Get familiar with [Google Fonts](https://fonts.google.com/), look into **image styling** and _beware_ of **line styling** and why look up why you shouldn't use it. Include social icons on the page which redirect you to respective social websites. Try looking into various backgrounds for the web page.
 
 Some resources for the part:
 
@@ -44,4 +44,4 @@ Some resources for the part:
 * [https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text](https://developer.mozilla.org/en-US/docs/Learn/CSS/Styling_text)
 * [https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout)
 
-If you have **any sort of doubt**, feel **absolutely** free to post it on the group or PM your mentors.
+If you have **any sort of doubt**, feel free to post it on the group or PM your mentors.
