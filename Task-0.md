@@ -1,5 +1,6 @@
 # Using Git
-This task will familiarise you with the basic concepts of using git: making a repository, creating new branches, making changes in branches, and merging the branches. 
+This task will familiarise you with the basic concepts of using git: making a repository, creating new branches, making changes in branches, and merging the branches. Go through the resources mentioned below, to get a better understanding of how git works, and what the various process imply.
+
 - To create a new repository, use `git clone <repo-url>`, then move to the repository using `cd <repo-name>`
 - A branch is basically a copy of the existing code, usually in the master branch, where you make experimental and incremental changes, such as bug fixing or adding new features. Once you are satisfied with the changes, the branch is merged with the master, and the master branch now has the updated code.
 - To create a new branch, use `git checkout -b <branch-name>`. This will create a new branch, and move you to that branch. Any changes you make here will only be reflected in that particular branch, until you merge the changes.
