@@ -17,7 +17,7 @@ and check git version using - ```git --version```
 ## Create Repositories
 To clone an existing repository:
 
-```$git clone https://github.com/stupendoussuperpowers/repo.git``` 
+```$ git clone https://github.com/stupendoussuperpowers/repo.git``` 
 
 To create a new local repository: 
 
