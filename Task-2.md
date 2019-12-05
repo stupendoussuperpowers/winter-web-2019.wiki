@@ -3,7 +3,13 @@
 
 Hey guys, we will now start off with **Task - 2**. We recommend that you start this task only **after you finish task 1**.
 
-For this task, you have to _recreate_ the given Web Page using HTML and learn how to use media queries in order to make the given webpage mobile compatible. 
+For this task, you have to _recreate_ the given Web Page using HTML as well as CSS and learn how to use media queries in order to make the given webpage mobile compatible.
+
+Here are the images of the wesitethat ou have to recreate:
+
+![Desktop Version](Task-2.1.jpeg) 
+![Tablet Version](Task-2.2.jpeg)
+![Mobile Version](Task-2.3.jpeg)
 
 For this task, we want you guys to focus on a few CSS Layout Models:
 * Flex Box
@@ -24,9 +30,9 @@ Resources for this part:
 
 * [Responsive Web Design](https://www.w3schools.com/html/html_responsive.asp)
 * [Flex Box Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
-- Reccomended for Flex Box: **[https://flexboxfroggy.com](https://flexboxfroggy.com)**
 
-- Understanding Selectors and Fonts in CSS
+- Reccomended for Flex Box **[https://flexboxfroggy.com](https://flexboxfroggy.com)**
+
 * [CSS Selectors Reference](https://www.w3schools.com/cssref/css_selectors.asp)
 * [CSS Fonts](https://www.w3schools.com/css/css_font.asp)
 
