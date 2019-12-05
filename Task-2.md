@@ -22,7 +22,7 @@ In this directory, place your html as well as your CSS files.
 
 Resources for this part:
 
-* [https://www.w3schools.com/html/html_responsive.asp](https://www.w3schools.com/html/html_responsive.asp)
+* [Responsive Web Design](https://www.w3schools.com/html/html_responsive.asp)
 * [Flex Box Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
 - If you don't understand from the guide, refer to this:
