@@ -5,7 +5,7 @@ Hey guys, we will now start off with **Task - 2**. We recommend that you start t
 
 For this task, you have to _recreate_ the given Web Page using HTML as well as CSS and learn how to use media queries in order to make the given webpage mobile compatible.
 
-**The JPEG format of the images of the Website that you will be Recreating are on the master branch, int he directory task_2**
+**The JPEG format of the images of the website that you will be recreating are on the master branch, int he directory task_2**
 
 
 For this task, we want you guys to focus on a few CSS Layout Models:
