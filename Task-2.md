@@ -5,11 +5,8 @@ Hey guys, we will now start off with **Task - 2**. We recommend that you start t
 
 For this task, you have to _recreate_ the given Web Page using HTML as well as CSS and learn how to use media queries in order to make the given webpage mobile compatible.
 
-Here are the images of the wesitethat ou have to recreate:
+**The JPEG for the Website that you will be Recreating are on the master branch, int he directory task_2**
 
-![](x-special/nautilus-clipboard copy file:///home/swadhinroutray/Desktop/Task-2.2.jpeg)
-![Tablet Version](Task-2.2.jpeg)
-![Mobile Version](Task-2.3.jpeg)
 
 For this task, we want you guys to focus on a few CSS Layout Models:
 * Flex Box
