@@ -25,9 +25,7 @@ Resources for this part:
 * [Responsive Web Design](https://www.w3schools.com/html/html_responsive.asp)
 * [Flex Box Guide](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
 
-- If you don't understand from the guide, refer to this:
-
-* [https://flexboxfroggy.com](https://flexboxfroggy.com)
+- Reccomended for Flex Box **[https://flexboxfroggy.com](https://flexboxfroggy.com)**
 
 * [CSS Selectors Reference](https://www.w3schools.com/cssref/css_selectors.asp)
 * [CSS Fonts](https://www.w3schools.com/css/css_font.asp)
