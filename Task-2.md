@@ -7,7 +7,7 @@ For this task, you have to _recreate_ the given Web Page using HTML as well as C
 
 Here are the images of the wesitethat ou have to recreate:
 
-![Desktop Version](Task-2.1.jpeg) 
+![](x-special/nautilus-clipboard copy file:///home/swadhinroutray/Desktop/Task-2.2.jpeg)
 ![Tablet Version](Task-2.2.jpeg)
 ![Mobile Version](Task-2.3.jpeg)
 
