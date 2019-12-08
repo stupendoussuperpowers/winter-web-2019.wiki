@@ -12,7 +12,7 @@ For this task, we want you guys to focus on a few CSS Layout Models:
 * Flex Box
 * CSS Grid
 
-Try flex box and grid for a framework and use media queries to make it responsive.
+Try flex box for a framework and use media queries to make it responsive.
 
 For this part of the task,
 
