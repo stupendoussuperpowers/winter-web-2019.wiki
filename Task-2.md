@@ -35,19 +35,19 @@ Resources for this part:
 
 A very important resource that you all should go through: 
 
-[Morzilla Developer Network](https://developer.mozilla.org/en-US/)
+[Mozilla Developer Network](https://developer.mozilla.org/en-US/)
 
 ### Important
 
 - Some concepts to check out during this task:
         - Font Size
         - View/height/width
-- Understand the conceptual differences betweem: `em`,`rem`,`px`&`%`. 
+- Understand the conceptual differences between: `em`,`rem`,`px`&`%`. 
 
-- To check wether your media queries are completely functional or not, you should learn how to use the **Chrome Developer Tools** to the fullest. Refer to the following video for the same.
+- To check whether your media queries are completely functional or not, you should learn how to use the **Chrome Developer Tools** to the fullest. Refer to the following video for the same.
 
 * [How To Test Your Website In Different Browsers and Mobile Devices - Google Chrome & Firefox DevTools](https://www.youtube.com/watch?v=vs2TYCMCuL8)
 
-If you have **any sort of doubt**, feel free to post it on the group or PM your mentors.
+If you have any sort of doubt, feel free to post it on the group or PM your mentors.
 
 
