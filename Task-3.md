@@ -1,6 +1,6 @@
 # Task-3
 
- For this task you have to Create a **Quiz** using HTML, CSS, and Javascript, a new question will render after every answered question and the score needs to be maintained.
+ For this task you have to design a **Form** using HTML, CSS, and Javascript. You have to validate the form and display the input details once the form is submitted.
 
 JavaScript is a very powerful client-side scripting language. It is used mainly for enhancing the interaction of a user with the webpage.
 For this part of the task,
@@ -18,12 +18,18 @@ Your folder should have:
 * ```style.css``` - Stylesheet
 * ```script.js``` - JavaScript file.
 
-### Guidelines for the Quiz:
-* At least one MCQ Question, where the answers are Buttons.
-* At least one AnswerBox Question, where the answer should be submitted in a text box.
-* At least one Multiple Correct Answer, where the answer should utilise Check Boxes.
-* All the questions can be hardcoded within your JS File.
-* Update the score, after each attempt.
+### Guidelines for the Form:
+* Elements to be taken as input:
+  1. Name
+  2. Username (Should contain a digit)
+  3. Email (Look up **JS regex expression** for email validation)
+  4. Phone Number (10 digits)
+  5. Password and Confirm Password (Input type should be password, minimum length of 8, should contain at least one digit and uppercase/lowercase alphabets)
+  6. An "I agree to the terms and conditions" checkbox.
+
+* If any input is incorrect, mark the particular element in red, and display an error message below the input field.
+* Display all the input in a separate space below after submitting.
+* Try Making it responsive
 * Make it look pretty.
 
 ### Resources for this part:
